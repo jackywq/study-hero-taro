@@ -1,0 +1,7 @@
+.container { padding: 16px; }
+.question-card { margin: 12px 0; }
+.options { display: grid; gap: 10px; }
+.option { background: #fff; border-radius: 12px; padding: 12px; }
+.correct { border: 2px solid #22c55e; }
+.wrong { border: 2px solid #ef4444; }
+.footer { display: flex; justify-content: space-between; margin-top: 16px; }

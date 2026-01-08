@@ -1,0 +1,27 @@
+.container {
+  padding: 20px;
+}
+.section-title {
+  font-weight: 600;
+  font-size: 18px;
+  margin: 12px 0;
+}
+.topics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.topic-card {
+  background: linear-gradient(135deg, #FF8A5A, #FF6B35);
+  color: #fff;
+  border-radius: 16px;
+  padding: 16px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.quick-start {
+  margin-top: 16px;
+}
