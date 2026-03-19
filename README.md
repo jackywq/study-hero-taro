@@ -10,6 +10,7 @@
 - **样式**: Sass (SCSS)
 - **构建工具**: Webpack 5 (H5), Taro CLI
 - **包管理**: npm
+- **版本要求**: Node 版本 ≥20
 
 ## 📂 目录结构
 
@@ -52,6 +53,7 @@ npm install
 ```bash
 npm run dev:h5
 ```
+
 启动后访问: `http://localhost:10088` (端口可能根据占用情况自动调整，请查看终端输出)
 
 **微信小程序端:**
@@ -59,6 +61,7 @@ npm run dev:h5
 ```bash
 npm run dev:weapp
 ```
+
 启动后需使用微信开发者工具导入 `dist/` 目录进行预览。
 
 ### 3. 构建生产版本
