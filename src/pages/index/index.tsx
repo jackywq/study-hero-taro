@@ -13,7 +13,7 @@ import "./index.scss";
 export default function Index() {
   const [topic, setTopic] = useState("AI基础");
   const [difficulty, setDifficulty] = useState<"easy" | "medium" | "hard">(
-    "easy"
+    "easy",
   );
 
   const topics = ["AI基础", "前端开发", "数据结构", "操作系统"];
@@ -25,7 +25,7 @@ export default function Index() {
 
   const start = () => {
     const url = `/pages/topic-set/topic-set?topic=${encodeURIComponent(
-      topic
+      topic,
     )}&difficulty=${difficulty}`;
     Taro.navigateTo({ url });
   };
